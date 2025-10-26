@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
 const TabsWidget = () => {
-  const [activeTab, setActiveTab] = useState('about');
+  const [activeTab, setActiveTab] = useState('about Me');
 
   const handleTabClick = (tab: string) => {
     setActiveTab(tab);
@@ -27,80 +27,73 @@ const TabsWidget = () => {
         <rect y="21.3757" width="9.31217" height="9.31217" rx="1.16402" fill="#4A4E54"/>
         <rect x="10.6878" y="21.3757" width="9.31217" height="9.31217" rx="1.16402" fill="#4A4E54"/>
         </svg>
-
       </div>
       <div className="flex flex-col w-full">
-
-      <div className="flex items-center justify-center w-[95%] gap-1">
-      <div className="flex bg-zinc-900/70 rounded-2xl p-1.5 w-full gap-1.5">
-        {['about Me', 'experiences', 'recommended'].map((tab) => (
-          <button
-            key={tab}
-            onClick={() => handleTabClick(tab)}
-            className={`flex-1 rounded-full px-5 py-4 text-sm font-medium transition-colors text-center ${
-              activeTab === tab ? 'tab-active' : 'tab-inactive'
+        <div className="flex items-center justify-center w-[95%] gap-1">
+          <div className="flex bg-zinc-900/70 rounded-2xl p-1.5 w-full gap-1.5">
+            {['about Me', 'experiences', 'recommended'].map((tab) => (
+              <button
+                key={tab}
+                onClick={() => handleTabClick(tab)}
+                className={`flex-1 rounded-full px-5 py-4 text-sm font-medium transition-colors text-center ${
+                  activeTab === tab ? 'tab-active' : 'tab-inactive'
+                }`}
+              >
+                {tab.charAt(0).toUpperCase() + tab.slice(1)}
+              </button>
+            ))}
+          </div>
+        </div>
+        <div className="mt-6">
+          <div
+            id="about"
+            className={`tab-content h-48 overflow-y-auto custom-scrollbar pr-3 ${
+              activeTab !== 'about Me' && 'hidden'
             }`}
           >
-            {tab.charAt(0).toUpperCase() + tab.slice(1)}
-          </button>
-        ))}
-      </div>
-    </div>
-
-      <div className="mt-6">
-  <div
-    id="about"
-    className={`tab-content h-48 overflow-y-auto custom-scrollbar pr-3 ${
-      activeTab !== 'about Me' && 'hidden'
-    }`}
-  >
-    <p className="text-[16px] leading-[25px] font-normal text-[#969696] font-['Plus_Jakarta_Sans'] not-italic">
-      Hi, I'm Dave Thompson, a Senior Account Executive at Salesforce. With over 3 years at the company, I specialize in helping enterprise clients optimize their CRM systems and drive revenue growth.
-      <br /><br />
-      I’m passionate about building strong client relationships and leveraging data-driven insights to solve complex business challenges. When I'm not working, I enjoy mentoring new sales professionals and exploring innovative tech solutions.
-      <br /><br />
-      Based in Santa Carla, I live with my wife Tiffany and our twin daughters, Emma and Ella. Outside of work, I enjoy reading about AI in business, attending industry conferences, and spending quality time with my family.
-    </p>
-  </div>
-
-  <div
-    id="experiences"
-    className={`tab-content h-48 overflow-y-auto custom-scrollbar pr-3 ${
-      activeTab !== 'experiences' && 'hidden'
-    }`}
-  >
-    <p className="text-[16px] leading-[25px] font-normal text-[#969696] font-['Plus_Jakarta_Sans'] not-italic">
-      <strong>Salesforce</strong> (2019 – Present)
-      <br />- Senior Account Executive – Enterprise Solutions
-      <br />- Consistently exceeded sales quotas by 120%+ annually
-      <br />- Led strategic enterprise deals across multiple industries
-      <br />- Mentored and trained junior sales representatives
-      <br /><br />
-      <strong>TechCorp Inc.</strong> (2014 – 2019)
-      <br />- Senior Sales Development Representative
-      <br />- Developed high-performing sales pipelines for enterprise clients
-      <br />- Recognized as Top Performer for 3 consecutive years
-      <br />- Implemented CRM best practices that increased team efficiency
-    </p>
-  </div>
-
-  <div
-    id="recommended"
-    className={`tab-content h-48 overflow-y-auto custom-scrollbar pr-3 ${
-      activeTab !== 'recommended' && 'hidden'
-    }`}
-  >
-    <p className="text-[16px] leading-[25px] font-normal text-[#969696] font-['Plus_Jakarta_Sans'] not-italic">
-      Here are a few resources I recommend for sales and CRM professionals:
-      <br /><br />- Salesforce "State of Sales" 2025 Report
-      <br />- Whitepaper: Leveraging AI in Customer Relationship Management
-      <br />- Customer success story: Acme Corp - Enterprise Sales Transformation
-      <br />- Podcast: "The Modern Sales Leader"
-    </p>
-  </div>
-</div>
-
-
+            <p className="text-[16px] leading-[25px] font-normal text-[#969696] font-['Plus_Jakarta_Sans'] not-italic">
+              Hi, I'm Dave Thompson, a Senior Account Executive at Salesforce. With over 3 years at the company, I specialize in helping enterprise clients optimize their CRM systems and drive revenue growth.
+              <br /><br />
+              I’m passionate about building strong client relationships and leveraging data-driven insights to solve complex business challenges. When I'm not working, I enjoy mentoring new sales professionals and exploring innovative tech solutions.
+              <br /><br />
+              Based in Santa Carla, I live with my wife Tiffany and our twin daughters, Emma and Ella. Outside of work, I enjoy reading about AI in business, attending industry conferences, and spending quality time with my family.
+            </p>
+          </div>
+          <div
+            id="experiences"
+            className={`tab-content h-48 overflow-y-auto custom-scrollbar pr-3 ${
+              activeTab !== 'experiences' && 'hidden'
+            }`}
+          >
+            <p className="text-[16px] leading-[25px] font-normal text-[#969696] font-['Plus_Jakarta_Sans'] not-italic">
+              <strong>Salesforce</strong> (2019 – Present)
+              <br />- Senior Account Executive – Enterprise Solutions
+              <br />- Consistently exceeded sales quotas by 120%+ annually
+              <br />- Led strategic enterprise deals across multiple industries
+              <br />- Mentored and trained junior sales representatives
+              <br /><br />
+              <strong>TechCorp Inc.</strong> (2014 – 2019)
+              <br />- Senior Sales Development Representative
+              <br />- Developed high-performing sales pipelines for enterprise clients
+              <br />- Recognized as Top Performer for 3 consecutive years
+              <br />- Implemented CRM best practices that increased team efficiency
+            </p>
+          </div>
+          <div
+            id="recommended"
+            className={`tab-content h-48 overflow-y-auto custom-scrollbar pr-3 ${
+              activeTab !== 'recommended' && 'hidden'
+            }`}
+          >
+            <p className="text-[16px] leading-[25px] font-normal text-[#969696] font-['Plus_Jakarta_Sans'] not-italic">
+              Here are a few resources I recommend for sales and CRM professionals:
+              <br /><br />- Salesforce "State of Sales" 2025 Report
+              <br />- Whitepaper: Leveraging AI in Customer Relationship Management
+              <br />- Customer success story: Acme Corp - Enterprise Sales Transformation
+              <br />- Podcast: "The Modern Sales Leader"
+            </p>
+          </div>
+        </div>
       </div>
     </div>
   );
