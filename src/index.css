@@ -67,3 +67,21 @@ html.dark {
   position: relative;
   z-index: 1; 
 }
+
+@media(max-width: 1200px) {
+    .tab-active, .tab-inactive {
+        font-size: 12px;
+    }
+}
+
+@media(max-width: 1024px) {
+    .tab-active, .tab-inactive {
+        font-size: 16px;
+    }
+}
+
+@media(max-width: 550px) {
+    .tab-active, .tab-inactive {
+        font-size: 10px;
+    }
+}

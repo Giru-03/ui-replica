@@ -115,11 +115,11 @@ const renderGallery = () => {
       <div className="flex flex-col w-[93.5%]">
       
       <div className="flex items-center justify-between">
-        <button className="bg-[#171717] text-white rounded-2xl px-8 py-3 font-['Poppins'] not-italic font-medium text-[18px] leading-[30px] shadow-[inset_0px_4px_10px_2px_rgba(0,0,0,0.25)]">
+        <button className="bg-[#171717] text-white rounded-2xl lg:px-8 sm:px-6 px-4 lg:py-3 sm:py-2 py-1  font-['Poppins'] not-italic font-medium lg:text-[18px] md:text-[14px] leading-[30px] shadow-[inset_0px_4px_10px_2px_rgba(0,0,0,0.25)]">
           Gallery
         </button>
         <div className="flex items-center space-x-2">
-          <label className="text-zinc-300 bg-[rgba(255,255,255,0.03)] rounded-[104px] px-6 py-3 mr-7 text-xs font-semibold transition-colors cursor-pointer shadow-[-0.5px_-0.5px_6.9px_rgba(255,255,255,0.25),9px_10px_7.1px_rgba(0,0,0,0.4),inset_0px_0px_48.9064px_rgba(255,255,255,0.05),inset_0px_3.26043px_3.26043px_rgba(255,255,255,0.15)] backdrop-blur-[52.28px] hover:bg-[rgba(255,255,255,0.05)] flex flex-row items-center justify-center gap-1">
+          <label className="text-zinc-300 bg-[rgba(255,255,255,0.03)] rounded-[104px] px-4 py-2 sm:px-6 sm:py-3 mr-2 sm:mr-7 text-[8px] sm:text-xs font-semibold transition-colors cursor-pointer shadow-[-0.5px_-0.5px_6.9px_rgba(255,255,255,0.25),9px_10px_7.1px_rgba(0,0,0,0.4),inset_0px_0px_48.9064px_rgba(255,255,255,0.05),inset_0px_3.26043px_3.26043px_rgba(255,255,255,0.15)] backdrop-blur-[52.28px] hover:bg-[rgba(255,255,255,0.05)] flex flex-row items-center justify-center gap-1">
             <svg width="10" height="10" viewBox="0 0 10 10" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path d="M4.03226 8.82056C4.03226 9.02108 4.11191 9.21338 4.2537 9.35517C4.39549 9.49696 4.58779 9.57661 4.78831 9.57661C4.98882 9.57661 5.18113 9.49696 5.32291 9.35517C5.4647 9.21338 5.54435 9.02108 5.54435 8.82056V5.54435H8.82056C9.02108 5.54435 9.21338 5.4647 9.35517 5.32291C9.49696 5.18113 9.57661 4.98882 9.57661 4.78831C9.57661 4.58779 9.49696 4.39549 9.35517 4.2537C9.21338 4.11191 9.02108 4.03226 8.82056 4.03226H5.54435V0.756048C5.54435 0.555532 5.4647 0.363228 5.32291 0.221441C5.18113 0.0796549 4.98882 0 4.78831 0C4.58779 0 4.39549 0.0796549 4.2537 0.221441C4.11191 0.363228 4.03226 0.555532 4.03226 0.756048V4.03226H0.756048C0.555532 4.03226 0.363228 4.11191 0.221441 4.2537C0.0796549 4.39549 0 4.58779 0 4.78831C0 4.98882 0.0796549 5.18113 0.221441 5.32291C0.363228 5.4647 0.555532 5.54435 0.756048 5.54435H4.03226V8.82056Z" fill="white"/>
             </svg>
@@ -129,14 +129,14 @@ ADD IMAGE
           <button
             onClick={handlePrev}
             disabled={isPrevDisabled}
-            className="bg-[linear-gradient(139.14deg,#303439_12.4%,#161718_94.96%)] shadow-[-5px_-3px_30px_-10px_#96BEE7,4px_5px_30px_5px_#101213] text-zinc-300 rounded-full p-1.5 transition-colors hover:bg-black hover:text-zinc-100 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+            className="bg-[linear-gradient(139.14deg,#303439_12.4%,#161718_94.96%)] shadow-[-5px_-3px_30px_-10px_#96BEE7,4px_5px_30px_5px_#101213] text-zinc-300 rounded-full p-0.5 sm:p-1.5 transition-colors hover:bg-black hover:text-zinc-100 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
           >
             <ChevronLeftIcon />
           </button>
           <button
             onClick={handleNext}
             disabled={isNextDisabled}
-            className="bg-[linear-gradient(139.14deg,#303439_12.4%,#161718_94.96%)] shadow-[-5px_-3px_30px_-10px_#96BEE7,4px_5px_30px_5px_#101213] text-zinc-300 rounded-full p-1.5 transition-colors hover:bg-black hover:text-zinc-100 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+            className="bg-[linear-gradient(139.14deg,#303439_12.4%,#161718_94.96%)] shadow-[-5px_-3px_30px_-10px_#96BEE7,4px_5px_30px_5px_#101213] text-zinc-300 rounded-full p-0.5 sm:p-1.5 transition-colors hover:bg-black hover:text-zinc-100 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
           >
             <ChevronRightIcon />
           </button>

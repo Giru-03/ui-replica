@@ -35,7 +35,7 @@ const TabsWidget = () => {
               <button
                 key={tab}
                 onClick={() => handleTabClick(tab)}
-                className={`flex-1 rounded-full px-5 py-4 text-sm font-medium transition-colors text-center ${
+                className={`flex-1 rounded-full px-3 py-2 sm:px-5 sm:py-4 text-sm font-medium transition-colors text-center ${
                   activeTab === tab ? 'tab-active' : 'tab-inactive'
                 }`}
               >
@@ -54,7 +54,7 @@ const TabsWidget = () => {
             <p className="text-[16px] leading-[25px] font-normal text-[#969696] font-['Plus_Jakarta_Sans'] not-italic">
               Hi, I'm Dave Thompson, a Senior Account Executive at Salesforce. With over 3 years at the company, I specialize in helping enterprise clients optimize their CRM systems and drive revenue growth.
               <br /><br />
-              I’m passionate about building strong client relationships and leveraging data-driven insights to solve complex business challenges. When I'm not working, I enjoy mentoring new sales professionals and exploring innovative tech solutions.
+              I'm passionate about building strong client relationships and leveraging data-driven insights to solve complex business challenges. When I'm not working, I enjoy mentoring new sales professionals and exploring innovative tech solutions.
               <br /><br />
               Based in Santa Carla, I live with my wife Tiffany and our twin daughters, Emma and Ella. Outside of work, I enjoy reading about AI in business, attending industry conferences, and spending quality time with my family.
             </p>
